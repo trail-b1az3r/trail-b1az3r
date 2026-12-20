@@ -12,6 +12,8 @@
 
 <a href="https://github.com/trail-b1az3r/vivify-to-reesabers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vivify-to-reesabers-dark.svg"><img src="assets/project-vivify-to-reesabers-light.svg" width="49%" alt="vivify-to-reesabers"></picture></a>&nbsp;<a href="https://github.com/trail-b1az3r/HyperNix-pip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hypernix-pip-dark.svg"><img src="assets/project-hypernix-pip-light.svg" width="49%" alt="HyperNix-pip"></picture></a>
 
+<a href="https://github.com/trail-b1az3r/OyNIx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-oynix-dark.svg"><img src="assets/project-oynix-light.svg" width="49%" alt="OyNIx"></picture></a>&nbsp;<a href="https://github.com/trail-b1az3r/site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-site-dark.svg"><img src="assets/project-site-light.svg" width="49%" alt="site"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

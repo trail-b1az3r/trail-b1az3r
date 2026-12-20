@@ -1,0 +1,1130 @@
+{
+ "key": "192c7bab",
+ "stars": 30,
+ "contributions": 5995,
+ "repos": 88,
+ "followers": 11,
+ "languages": [
+  [
+   "HLSL",
+   44887669
+  ],
+  [
+   "Python",
+   30388015
+  ],
+  [
+   "Rust",
+   20685184
+  ],
+  [
+   "C++",
+   15316479
+  ],
+  [
+   "QML",
+   6557660
+  ],
+  [
+   "C#",
+   4645521
+  ],
+  [
+   "TypeScript",
+   3139817
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 234,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 27,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 59,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 26,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 9,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 18,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 64,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 44,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 15,
+  "longest": 33
+ },
+ "pins": [
+  {
+   "name": "vivify-quest",
+   "url": "https://github.com/trail-b1az3r/vivify-quest",
+   "text": "Vivify ported to Quest! (With working windows maps)",
+   "fork": false,
+   "stars": 18,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Flipper-books",
+   "url": "https://github.com/trail-b1az3r/Flipper-books",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "vivify-to-reesabers",
+   "url": "https://github.com/trail-b1az3r/vivify-to-reesabers",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "HyperNix-pip",
+   "url": "https://github.com/trail-b1az3r/HyperNix-pip",
+   "text": "Ai training toolkit",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "ai-coding",
+    "amd64",
+    "custom-api",
+    "gtx",
+    "hypernix",
+    "ios",
+    "language-model",
+    "linux",
+    "llm",
+    "local",
+    "machine-learning",
+    "ml",
+    "models",
+    "nvidia",
+    "nvidia-cuda",
+    "nvidia-gpu",
+    "python",
+    "training",
+    "vibe-coded"
+   ]
+  },
+  {
+   "name": "OyNIx",
+   "url": "https://github.com/trail-b1az3r/OyNIx",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "site",
+   "url": "https://github.com/trail-b1az3r/site",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "trail-b1az3r",
+   "url": "https://github.com/trail-b1az3r/trail-b1az3r",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "vivify-quest",
+   "url": "https://github.com/trail-b1az3r/vivify-quest",
+   "text": "Vivify ported to Quest! (With working windows maps)",
+   "fork": false,
+   "stars": 18,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "default",
+   "url": "https://github.com/trail-b1az3r/default",
+   "text": "my default template repo",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "blaze-ai-news",
+   "url": "https://github.com/trail-b1az3r/blaze-ai-news",
+   "text": "AI news, models, HyperNix, benchmarks and graphs",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "spire-shell",
+   "url": "https://github.com/trail-b1az3r/spire-shell",
+   "text": "ai coded",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "everclear",
+   "url": "https://github.com/trail-b1az3r/everclear",
+   "text": "AMER for the GTX 1080 / 1080 Ti on Linux (Proton), with PascalVODKA's GTX 10 port",
+   "fork": false,
+   "stars": 0,
+   "language": "HLSL",
+   "topics": []
+  },
+  {
+   "name": "LookAtTheSky",
+   "url": "https://github.com/trail-b1az3r/LookAtTheSky",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "qounters-qounts",
+   "url": "https://github.com/trail-b1az3r/qounters-qounts",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "HyperNix-models",
+   "url": "https://github.com/trail-b1az3r/HyperNix-models",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "v1",
+   "url": "https://github.com/trail-b1az3r/v1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "transformers",
+   "url": "https://github.com/trail-b1az3r/transformers",
+   "text": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "vivify-to-reesabers",
+   "url": "https://github.com/trail-b1az3r/vivify-to-reesabers",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "askii",
+   "url": "https://github.com/trail-b1az3r/askii",
+   "text": "A MakeCode project",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "xtronssh",
+   "url": "https://github.com/trail-b1az3r/xtronssh",
+   "text": "A MakeCode project",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "xtrssh",
+   "url": "https://github.com/trail-b1az3r/xtrssh",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "drillion",
+   "url": "https://github.com/trail-b1az3r/drillion",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "No-Chat-Reports",
+   "url": "https://github.com/trail-b1az3r/No-Chat-Reports",
+   "text": "Disable Player Chat Reporting and make user messages untrackable.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "arcade-ballistics",
+   "url": "https://github.com/trail-b1az3r/arcade-ballistics",
+   "text": "A MakeCode project",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "HyperNix-pip",
+   "url": "https://github.com/trail-b1az3r/HyperNix-pip",
+   "text": "Ai training toolkit",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": [
+    "ai",
+    "ai-coding",
+    "amd64",
+    "custom-api",
+    "gtx",
+    "hypernix",
+    "ios",
+    "language-model",
+    "linux",
+    "llm",
+    "local",
+    "machine-learning",
+    "ml",
+    "models",
+    "nvidia",
+    "nvidia-cuda",
+    "nvidia-gpu",
+    "python",
+    "training",
+    "vibe-coded"
+   ]
+  },
+  {
+   "name": "dotfiles",
+   "url": "https://github.com/trail-b1az3r/dotfiles",
+   "text": "The ML4W OS - Dotfiles for Hyprland - An advanced and full-featured configuration for the dynamic tiling window manager Hyprland. Ready to install for Arch Linux, Fedora and openSuse.",
+   "fork": true,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "ports-",
+   "url": "https://github.com/trail-b1az3r/ports-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "spanish-work",
+   "url": "https://github.com/trail-b1az3r/spanish-work",
+   "text": "i got gpt to convert the python code i wrote for this into html",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "linux-surface",
+   "url": "https://github.com/trail-b1az3r/linux-surface",
+   "text": "Linux Kernel for Surface Devices",
+   "fork": true,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "z-nd",
+   "url": "https://github.com/trail-b1az3r/z-nd",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "OyNIx",
+   "url": "https://github.com/trail-b1az3r/OyNIx",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "StonedGem",
+   "url": "https://github.com/trail-b1az3r/StonedGem",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Fuck-admiral",
+   "url": "https://github.com/trail-b1az3r/Fuck-admiral",
+   "text": "Chrome extension meant to neutralize Admiral's very evil Adblock Recovery 👿",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "EasyOffset-quest",
+   "url": "https://github.com/trail-b1az3r/EasyOffset-quest",
+   "text": "Beat Saber mod for easy controller adjustments",
+   "fork": true,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Maxtubeplus-",
+   "url": "https://github.com/trail-b1az3r/Maxtubeplus-",
+   "text": "The best fork of YTPlus, the incredible enhancer for the YouTube app on iOS. Features over 100 customizable options, updated to the latest version without any subscription, and packed with even more tweaks than the original.",
+   "fork": false,
+   "stars": 0,
+   "language": "Objective-C",
+   "topics": []
+  },
+  {
+   "name": "distro",
+   "url": "https://github.com/trail-b1az3r/distro",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "site",
+   "url": "https://github.com/trail-b1az3r/site",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "nixorb",
+   "url": "https://github.com/trail-b1az3r/nixorb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "CustomModels",
+   "url": "https://github.com/trail-b1az3r/CustomModels",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "dots",
+   "url": "https://github.com/trail-b1az3r/dots",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Rayla-source",
+   "url": "https://github.com/trail-b1az3r/Rayla-source",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hyprland-plus",
+   "url": "https://github.com/trail-b1az3r/hyprland-plus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "pocketSO",
+   "url": "https://github.com/trail-b1az3r/pocketSO",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "bsqmods",
+   "url": "https://github.com/trail-b1az3r/bsqmods",
+   "text": "A repository containing information about mods available for the Meta Quest version of Beat Saber",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Vivify-Quest-Port-fml",
+   "url": "https://github.com/trail-b1az3r/Vivify-Quest-Port-fml",
+   "text": "um a vivify quest port",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "mdxl",
+   "url": "https://github.com/trail-b1az3r/mdxl",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Flipper-books",
+   "url": "https://github.com/trail-b1az3r/Flipper-books",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "reach",
+   "url": "https://github.com/trail-b1az3r/reach",
+   "text": "tooglealbe reach",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "mcutils",
+   "url": "https://github.com/trail-b1az3r/mcutils",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "surface-touchd",
+   "url": "https://github.com/trail-b1az3r/surface-touchd",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Liveaspect8",
+   "url": "https://github.com/trail-b1az3r/Liveaspect8",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Objective-C",
+   "topics": []
+  },
+  {
+   "name": "RSOSTBTEST",
+   "url": "https://github.com/trail-b1az3r/RSOSTBTEST",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "notes-but-with-source-control",
+   "url": "https://github.com/trail-b1az3r/notes-but-with-source-control",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Swift",
+   "topics": []
+  },
+  {
+   "name": "notes",
+   "url": "https://github.com/trail-b1az3r/notes",
+   "text": "But with source control",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "stuff",
+   "url": "https://github.com/trail-b1az3r/stuff",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Hypernix-full",
+   "url": "https://github.com/trail-b1az3r/Hypernix-full",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "audiofixer",
+   "url": "https://github.com/trail-b1az3r/audiofixer",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "visagate",
+   "url": "https://github.com/trail-b1az3r/visagate",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "auto-singnal-reverter",
+   "url": "https://github.com/trail-b1az3r/auto-singnal-reverter",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "README.md",
+   "url": "https://github.com/trail-b1az3r/README.md",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Upscale",
+   "url": "https://github.com/trail-b1az3r/Upscale",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Objective-C",
+   "topics": []
+  },
+  {
+   "name": "youtubequest",
+   "url": "https://github.com/trail-b1az3r/youtubequest",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "blazed-dots",
+   "url": "https://github.com/trail-b1az3r/blazed-dots",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "hyprland-revolver",
+   "url": "https://github.com/trail-b1az3r/hyprland-revolver",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Scraper",
+   "url": "https://github.com/trail-b1az3r/Scraper",
+   "text": "Scrapes sites and uploads them to a dataset or you device",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "SM-PC16-Emulator-RELEASE",
+   "url": "https://github.com/trail-b1az3r/SM-PC16-Emulator-RELEASE",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "refract-shaders",
+   "url": "https://github.com/trail-b1az3r/refract-shaders",
+   "text": "t",
+   "fork": false,
+   "stars": 0,
+   "language": "GLSL",
+   "topics": []
+  },
+  {
+   "name": "reach-lite",
+   "url": "https://github.com/trail-b1az3r/reach-lite",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "kuto-supply",
+   "url": "https://github.com/trail-b1az3r/kuto-supply",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "oversteer",
+   "url": "https://github.com/trail-b1az3r/oversteer",
+   "text": "Steering Wheel Manager for GNU/Linux",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "flipper-aichat",
+   "url": "https://github.com/trail-b1az3r/flipper-aichat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ai-cli",
+   "url": "https://github.com/trail-b1az3r/ai-cli",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "HyperNix-tui",
+   "url": "https://github.com/trail-b1az3r/HyperNix-tui",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "GLaDOS-AI",
+   "url": "https://github.com/trail-b1az3r/GLaDOS-AI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Flipper-zero-rhythm-game",
+   "url": "https://github.com/trail-b1az3r/Flipper-zero-rhythm-game",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Flipper-0-specific-IR",
+   "url": "https://github.com/trail-b1az3r/Flipper-0-specific-IR",
+   "text": "Flipper zero ir files for unique devices",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hoodie",
+   "url": "https://github.com/trail-b1az3r/hoodie",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "f1sch-client-26.1",
+   "url": "https://github.com/trail-b1az3r/f1sch-client-26.1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Q-",
+   "url": "https://github.com/trail-b1az3r/Q-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "encoder",
+   "url": "https://github.com/trail-b1az3r/encoder",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "I-want-to-see-your-face-",
+   "url": "https://github.com/trail-b1az3r/I-want-to-see-your-face-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Apollo-aiporttolinuxattampt",
+   "url": "https://github.com/trail-b1az3r/Apollo-aiporttolinuxattampt",
+   "text": "Sunshine fork - The easiest way to stream with the native resolution of your client device trying to port to linux",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Qyik-client-",
+   "url": "https://github.com/trail-b1az3r/Qyik-client-",
+   "text": "A vibecoded, super optimized, Minecraft client",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "X-sharp-plus",
+   "url": "https://github.com/trail-b1az3r/X-sharp-plus",
+   "text": "chat gpt created coding lang",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Fireplace2-Ai-conversion",
+   "url": "https://github.com/trail-b1az3r/Fireplace2-Ai-conversion",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "vidual-codeing-godot4-claudeopus4.6",
+   "url": "https://github.com/trail-b1az3r/vidual-codeing-godot4-claudeopus4.6",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "GDScript",
+   "topics": []
+  },
+  {
+   "name": "RPG-gam",
+   "url": "https://github.com/trail-b1az3r/RPG-gam",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "vibe-OS-",
+   "url": "https://github.com/trail-b1az3r/vibe-OS-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hyper-nix.2",
+   "url": "https://github.com/trail-b1az3r/hyper-nix.2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Arch-injct",
+   "url": "https://github.com/trail-b1az3r/Arch-injct",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "viDE",
+   "url": "https://github.com/trail-b1az3r/viDE",
+   "text": "vibe coded desktop envivern ment for arch or ubuntu (hopefully)",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Workfont",
+   "url": "https://github.com/trail-b1az3r/Workfont",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Swift",
+   "topics": []
+  },
+  {
+   "name": "X1-test",
+   "url": "https://github.com/trail-b1az3r/X1-test",
+   "text": "A tiny custom model",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "LM-cli",
+   "url": "https://github.com/trail-b1az3r/LM-cli",
+   "text": "local model cli for linux for asking models, and finetuneing them",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "VCA",
+   "url": "https://github.com/trail-b1az3r/VCA",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "LiMe",
+   "url": "https://github.com/trail-b1az3r/LiMe",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Darkmode",
+   "url": "https://github.com/trail-b1az3r/Darkmode",
+   "text": "Dark mode",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ai-music-random",
+   "url": "https://github.com/trail-b1az3r/ai-music-random",
+   "text": "made by me and gpt",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "fire",
+   "url": "https://github.com/trail-b1az3r/fire",
+   "text": "A MakeCode project",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "physics-",
+   "url": "https://github.com/trail-b1az3r/physics-",
+   "text": "A MakeCode project",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "HROL-V1",
+   "url": "https://github.com/trail-b1az3r/HROL-V1",
+   "text": "hyper nix license",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "cutiy",
+   "url": "https://github.com/trail-b1az3r/cutiy",
+   "text": "a vibecoded compresser and encoder with a gui and terminal suport",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Lml-license",
+   "url": "https://github.com/trail-b1az3r/Lml-license",
+   "text": "this is a custom license",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "neoneoneo-Re",
+   "url": "https://github.com/trail-b1az3r/neoneoneo-Re",
+   "text": "for bugs found in neoneoneo Re and possible solutions",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "neoneoneoneo",
+   "url": "https://github.com/trail-b1az3r/neoneoneoneo",
+   "text": "modpack form neoforge using prism lancher",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "kkko",
+   "url": "https://github.com/trail-b1az3r/kkko",
+   "text": "ghjk",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
