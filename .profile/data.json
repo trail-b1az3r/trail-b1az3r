@@ -1,8 +1,8 @@
 {
- "key": "4fb4105e",
+ "key": "cc491a40",
  "stars": 30,
- "contributions": 5995,
- "repos": 88,
+ "contributions": 6013,
+ "repos": 87,
  "followers": 12,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Python",
-   30388015
+   30568457
   ],
   [
    "Rust",
@@ -19,11 +19,11 @@
   ],
   [
    "C++",
-   15316479
+   15419122
   ],
   [
    "QML",
-   6557660
+   6563477
   ],
   [
    "C#",
@@ -31,7 +31,7 @@
   ],
   [
    "TypeScript",
-   3139817
+   3140724
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 15,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 15,
+  "current": 17,
   "longest": 33
  },
  "pins": [
@@ -209,6 +213,15 @@
   }
  ],
  "all": [
+  {
+   "name": "HyperNixCode",
+   "url": "https://github.com/trail-b1az3r/HyperNixCode",
+   "text": "The open source coding agent.",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
   {
    "name": "trail-b1az3r",
    "url": "https://github.com/trail-b1az3r/trail-b1az3r",
@@ -1116,15 +1129,6 @@
    "name": "neoneoneoneo",
    "url": "https://github.com/trail-b1az3r/neoneoneoneo",
    "text": "modpack form neoforge using prism lancher",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "kkko",
-   "url": "https://github.com/trail-b1az3r/kkko",
-   "text": "ghjk",
    "fork": false,
    "stars": 0,
    "language": null,
