@@ -1,7 +1,7 @@
 {
- "key": "cb583e96",
- "stars": 30,
- "contributions": 6109,
+ "key": "305da2d2",
+ "stars": 31,
+ "contributions": 6169,
  "repos": 86,
  "followers": 12,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Python",
-   30940056
+   31078375
   ],
   [
    "Rust",
@@ -27,7 +27,7 @@
   ],
   [
    "C#",
-   5995694
+   6002793
   ],
   [
    "TypeScript",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 234,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 16,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 27,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 59,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 26,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 9,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 16,
+    "c": 76,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -166,7 +142,7 @@
    "url": "https://github.com/trail-b1az3r/Flipper-books",
    "text": "",
    "fork": false,
-   "stars": 3,
+   "stars": 4,
    "language": "C",
    "topics": []
   },
@@ -229,6 +205,15 @@
   }
  ],
  "all": [
+  {
+   "name": "Flipper-books",
+   "url": "https://github.com/trail-b1az3r/Flipper-books",
+   "text": "",
+   "fork": false,
+   "stars": 4,
+   "language": "C",
+   "topics": []
+  },
   {
    "name": "vmf1",
    "url": "https://github.com/trail-b1az3r/vmf1",
@@ -644,15 +629,6 @@
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Flipper-books",
-   "url": "https://github.com/trail-b1az3r/Flipper-books",
-   "text": "",
-   "fork": false,
-   "stars": 3,
-   "language": "C",
    "topics": []
   },
   {
