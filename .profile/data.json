@@ -1,7 +1,7 @@
 {
- "key": "b53da9cc",
- "stars": 31,
- "contributions": 6174,
+ "key": "61f0a4d0",
+ "stars": 33,
+ "contributions": 6216,
  "repos": 86,
  "followers": 12,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "C++",
-   16478562
+   16590063
   ],
   [
    "QML",
@@ -27,7 +27,7 @@
   ],
   [
    "C#",
-   6020956
+   6035487
   ],
   [
    "TypeScript",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 42,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 22,
+  "current": 23,
   "longest": 33
  },
  "pins": [
@@ -137,7 +141,7 @@
    "url": "https://github.com/trail-b1az3r/vivify-quest",
    "text": "Vivify ported to Quest! (With working windows maps)",
    "fork": false,
-   "stars": 18,
+   "stars": 19,
    "language": "C++",
    "topics": []
   },
@@ -148,6 +152,15 @@
    "fork": false,
    "stars": 4,
    "language": "C",
+   "topics": []
+  },
+  {
+   "name": "AvatarExtender",
+   "url": "https://github.com/trail-b1az3r/AvatarExtender",
+   "text": "A Beat Saber Quest mod beside CustomAvatars: avatars where the player was in replays, Dynamic Bone hair and skirts, and jiggle",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
    "topics": []
   },
   {
@@ -197,18 +210,27 @@
    "stars": 1,
    "language": "QML",
    "topics": []
-  },
-  {
-   "name": "site",
-   "url": "https://github.com/trail-b1az3r/site",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "TypeScript",
-   "topics": []
   }
  ],
  "all": [
+  {
+   "name": "vivify-quest",
+   "url": "https://github.com/trail-b1az3r/vivify-quest",
+   "text": "Vivify ported to Quest! (With working windows maps)",
+   "fork": false,
+   "stars": 19,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "AvatarExtender",
+   "url": "https://github.com/trail-b1az3r/AvatarExtender",
+   "text": "A Beat Saber Quest mod beside CustomAvatars: avatars where the player was in replays, Dynamic Bone hair and skirts, and jiggle",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
   {
    "name": "GlassAmp",
    "url": "https://github.com/trail-b1az3r/GlassAmp",
@@ -261,15 +283,6 @@
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "vivify-quest",
-   "url": "https://github.com/trail-b1az3r/vivify-quest",
-   "text": "Vivify ported to Quest! (With working windows maps)",
-   "fork": false,
-   "stars": 18,
-   "language": "C++",
    "topics": []
   },
   {
@@ -1119,15 +1132,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "cutiy",
-   "url": "https://github.com/trail-b1az3r/cutiy",
-   "text": "a vibecoded compresser and encoder with a gui and terminal suport",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
    "topics": []
   }
  ]
